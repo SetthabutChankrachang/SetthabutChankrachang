@@ -1,4 +1,4 @@
-# Hi there, 👋 I'm not a man. I'm a mutant. And I will be your end. 🧲
+# Hi there, I'm Setthabut Chankrachang. 👋
 
 **AI Engineering Student | Cybersecurity | Building a Specialized AI Security Harness**
 
